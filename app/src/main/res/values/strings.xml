@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SuperQuiz</string>
+    <string name="welcome_title">Welcome to SuperQuiz</string>
+    <string name="ask_name">What\'s your name?</string>
+    <string name="name_hint">Please type your name</string>
+    <string name="lets_play">Let\'s play</string>
+    <string name="next">Next</string>
+</resources>
